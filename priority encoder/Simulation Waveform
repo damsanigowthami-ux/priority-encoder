@@ -1,0 +1,8 @@
+After running the testbench, the waveform should show:
+
+D = 0000 → Y = 00, Valid = 0
+D = 0001 → Y = 00, Valid = 1
+D = 0010 → Y = 01, Valid = 1
+D = 0100 → Y = 10, Valid = 1
+D = 1000 → Y = 11, Valid = 1
+When multiple inputs are high (e.g., 0111 or 1111), the highest-priority input (D3 > D2 > D1 > D0) determines the output.
